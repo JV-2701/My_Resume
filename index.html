@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jatin Sharma | ServiceNow Developer, Pune</title>
+<meta name="description" content="ServiceNow Developer in Pune building Now Assist and AI agent solutions, Service Portal applications and REST integrations. CSA, CAD, CIS ITSM and CIS Data Foundation certified.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jatin Sharma | ServiceNow Developer">
+<meta property="og:description" content="Now Assist and AI agents, Service Portal, and integrations with AWS Bedrock and Azure. CSA, CAD, CIS-ITSM and CIS-DF certified.">
+<meta name="theme-color" content="#10332d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310332d'/%3E%3Cpath d='M19 8v11a4.5 4.5 0 0 1-9 0' fill='none' stroke='%23f2b632' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jatin Sharma","jobTitle":"ServiceNow Developer",
+"worksFor":{"@type":"Organization","name":"Mindsprint Digital India Pvt Ltd"},
+"address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"},
+"alumniOf":"Dr. D.Y. Patil Institute of Technology, Pimpri, Pune",
+"knowsAbout":["ServiceNow","Now Assist","AI Agents","Service Portal","Scripted REST APIs","AWS Bedrock"],
+"sameAs":["https://www.linkedin.com/in/jatinsharma6969","https://github.com/JV-2701"]}
+</script>
+<style>
+:root{
+  --pine:#10332d; --pine-2:#1c4a41; --leaf:#1b7350; --marigold:#f2b632;
+  --mist:#eef4f1; --line:#d3dfda; --ink:#14231f; --slate:#4b5f59;
+  --display:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;
+  --body:'Hanken Grotesk',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;color-scheme:light}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:12px;z-index:20;background:#fff;padding:10px 14px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:10;background:var(--pine);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:68px}
+.brand{font:600 1.15rem var(--display);text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:28px}
+.top nav a{text-decoration:none;color:#cfe0da;padding:8px 0}
+.top nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-block;font-weight:600;text-decoration:none;border-radius:6px;padding:12px 20px;border:1.5px solid transparent}
+.btn-main{background:var(--marigold);color:var(--pine)}
+.btn-main:hover{background:#ffca54}
+.btn-line{border-color:#7fa297;color:#fff}
+.btn-line:hover{background:var(--pine-2)}
+.top .btn{padding:8px 16px}
+
+/* Hero: the record form is the one showpiece on the page */
+.hero{background:linear-gradient(var(--pine) 0 calc(100% - 150px),#fff calc(100% - 150px));color:#fff;padding-top:64px}
+.hero h1{font:700 clamp(3rem,8.4vw,6.2rem)/.95 var(--display);letter-spacing:-.035em}
+.hero-row{display:grid;grid-template-columns:1.5fr auto;gap:28px 48px;align-items:end;margin:26px 0 52px}
+.lead{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.45;color:#dceae5;max-width:36em}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+.record{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 22px 50px -26px rgba(16,51,45,.55)}
+.record-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--mist);border-bottom:1px solid var(--line);padding:14px 26px}
+.record-bar strong{font:600 1.1rem var(--display)}
+.record-bar span{color:var(--slate)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px 44px;padding:26px}
+.fields div{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:center}
+.fields dt{color:var(--slate);text-align:right;font-size:.97rem}
+.fields dd{border:1px solid var(--line);border-radius:4px;padding:8px 12px;font-weight:500;min-height:43px;line-height:1.5}
+.fields .full{grid-column:1/-1}
+
+/* Sections */
+section{padding:88px 0}
+h2{font:700 clamp(2rem,4vw,2.9rem)/1.08 var(--display);letter-spacing:-.025em}
+.sub{color:var(--slate);margin-top:14px;max-width:62ch}
+
+/* Projects */
+.project{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 56px;padding:44px 0;border-top:1px solid var(--line)}
+.project:first-of-type{margin-top:44px;border-top:2px solid var(--pine)}
+.project h3{font:600 1.55rem/1.18 var(--display);letter-spacing:-.015em}
+.when{color:var(--slate);margin-top:8px}
+.result{margin-top:20px;font:600 1.12rem/1.4 var(--body);color:var(--leaf)}
+.points{display:grid;gap:10px;max-width:68ch}
+.points li{padding-left:20px;position:relative}
+.points li::before{content:'';position:absolute;left:0;top:.68em;width:8px;height:2px;background:var(--leaf)}
+.flow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:26px;margin:26px 0 20px}
+.flow li{position:relative;border:1px solid var(--line);background:var(--mist);border-radius:6px;padding:14px;line-height:1.35}
+.flow b{display:block;font-weight:600}
+.flow small{display:block;font-size:.9rem;color:var(--slate);margin-top:4px}
+.flow li+li::before{content:'';position:absolute;left:-27px;top:50%;width:26px;height:2px;background:var(--leaf)}
+.flow li+li::after{content:'';position:absolute;left:-10px;top:calc(50% - 4px);border:5px solid transparent;border-left:8px solid var(--leaf);border-right:0}
+.flow li:last-child{background:var(--pine);border-color:var(--pine);color:#fff}
+.flow li:last-child small{color:#c3d8d1}
+.built{color:var(--slate);font-size:.98rem}
+.built b{color:var(--ink);font-weight:600}
+
+/* Skills */
+.skills{background:var(--mist)}
+table{width:100%;border-collapse:collapse;margin-top:40px;background:#fff;border:1px solid var(--line)}
+th,td{text-align:left;vertical-align:top;padding:18px 22px;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;color:var(--slate);font-size:.97rem;padding:12px 22px}
+tbody th{font:600 1.08rem/1.4 var(--display);width:21%}
+td:last-child{width:27%;color:var(--slate)}
+
+/* Experience */
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 56px;margin-top:44px;padding-top:32px;border-top:2px solid var(--pine)}
+.job+.job{border-top:1px solid var(--line);margin-top:40px}
+.job h3{font:600 1.35rem/1.25 var(--display)}
+.certs{display:grid;gap:16px}
+.certs b{font-weight:600}
+.certs span{color:var(--slate);display:block}
+.about{max-width:66ch}
+.about p+p{margin-top:14px}
+
+/* Contact */
+.contact{background:var(--pine);color:#fff}
+.contact .sub{color:#cfe0da}
+.reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:36px 0}
+.reach div{display:grid;grid-template-columns:90px 1fr;padding:15px 0;border-bottom:1px solid #35594f}
+.reach dt{color:#a9c4bb}
+.reach dd{font-weight:500;overflow-wrap:anywhere}
+.reach a{text-underline-offset:4px;text-decoration-color:#7fa297}
+.reach a:hover{color:var(--marigold)}
+footer{background:var(--pine);color:#a9c4bb;padding:0 0 36px;font-size:.95rem}
+
+@media(max-width:860px){
+  .hero-row,.project,.job{grid-template-columns:minmax(0,1fr)}
+  .fields,.reach{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  body{font-size:1rem}
+  .wrap{padding:0 20px}
+  html{scroll-padding-top:116px}
+  .top .wrap{flex-wrap:wrap;gap:0 16px;padding-top:10px}
+  .top nav{order:3;width:100%;justify-content:space-between;gap:12px}
+  .top nav a{padding:10px 0}
+  .hero{padding-top:40px}
+  .hero-row{margin:20px 0 36px}
+  section{padding:60px 0}
+  .record-bar{padding:12px 18px;gap:0 12px}
+  .fields{padding:18px;gap:14px}
+  .fields div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .fields dt{text-align:left}
+  .flow{grid-auto-flow:row;grid-auto-columns:auto;gap:24px}
+  .flow li+li::before{left:26px;top:-25px;width:2px;height:24px}
+  .flow li+li::after{left:22px;top:-9px;border:5px solid transparent;border-top:8px solid var(--leaf);border-bottom:0}
+  thead{position:absolute;left:-9999px}
+  table,tbody,tr,tbody th,td,td:last-child{display:block;width:auto}
+  tr{border-bottom:1px solid var(--line);padding:16px 18px}
+  tbody th,td{border:0;padding:0}
+  td{margin-top:6px}
+  td:last-child::before{content:'Used in: '}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Jatin Sharma</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-main" href="Jatin_Sharma_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>ServiceNow Developer</h1>
+    <div class="hero-row">
+      <p class="lead">I'm Jatin Sharma. I build Now Assist and AI agent solutions, Service Portal applications, and integrations that connect ServiceNow with AWS Bedrock and Azure.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="mailto:purohtisharma0987@gmail.com">Email me</a>
+        <a class="btn btn-line" href="#projects">See projects</a>
+      </div>
+    </div>
+    <div class="record">
+      <div class="record-bar"><strong>Jatin Sharma</strong><span>Developer record</span></div>
+      <dl class="fields">
+        <div><dt>Company</dt><dd>Mindsprint Digital India</dd></div>
+        <div><dt>Location</dt><dd>Pune, India</dd></div>
+        <div><dt>Team</dt><dd>Centre of Excellence, AI and custom apps</dd></div>
+        <div><dt>In role since</dt><dd>September 2025</dd></div>
+        <div class="full"><dt>Certifications</dt><dd>CSA, CAD, CIS IT Service Management, CIS Data Foundation</dd></div>
+        <div class="full"><dt>Works with</dt><dd>Now Assist Skill Kit, AI Agents, Document Intelligence, Service Portal, Scripted REST APIs, Flow Designer, App Engine Studio</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">What I built at Mindsprint, how each one works, and what changed for the people using it.</p>
+
+    <article class="project">
+      <div>
+        <h3>URMS 2.0, Unified Rake Management System</h3>
+        <p class="when">January 2026 to present</p>
+        <p class="result">Four separate reporting sources brought into one portal</p>
+      </div>
+      <div>
+        <ul class="points">
+          <li>Lead Service Portal development for a rail logistics platform. It puts commercial and logistics figures in one place. Before, they were spread across Excel, Power BI, SAP and manual reports.</li>
+          <li>Build five connected workspaces for national commercial users: dashboard, analytics, reports, waiver tracking and approvals. They cover demurrage, wharfage, handling losses and plan versus actual.</li>
+          <li>Built an hourly job that calculates the KPIs once into a shared cache, so the national, zonal and regional views show the same figures without recalculating on every page load.</li>
+          <li>Limited dashboards and Excel exports to each user's role, zone or region.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works">
+          <li><b>Rake data</b><small>Commercial and logistics</small></li>
+          <li><b>Hourly job</b><small>Calculates KPIs once</small></li>
+          <li><b>Shared cache</b><small>Same figures at 3 levels</small></li>
+          <li><b>Portal</b><small>5 workspaces and exports</small></li>
+        </ol>
+        <p class="built"><b>Built with</b> Service Portal, AngularJS, Glide API, Scheduled Jobs</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Incident sentiment analysis with AWS Bedrock</h3>
+        <p class="when">April to May 2026</p>
+        <p class="result">About 35% less time to triage an incident</p>
+      </div>
+      <div>
+        <ul class="points">
+          <li>Built the ServiceNow side of a two-way integration. A trigger finds incidents with no sentiment value and calls the AWS Bedrock API with the incident details.</li>
+          <li>Received the returned payload through a Scripted REST API and mapped it to incident fields such as recommended action, emotion subtype and negative reason, ready for L1 agents.</li>
+          <li>Worked with a colleague who configured the AWS function and model instructions.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works">
+          <li><b>Trigger</b><small>Sentiment is empty</small></li>
+          <li><b>AWS Bedrock</b><small>Outbound call to Claude</small></li>
+          <li><b>Scripted REST API</b><small>Receives the payload</small></li>
+          <li><b>Incident form</b><small>Fields filled for L1</small></li>
+        </ol>
+        <p class="built"><b>Built with</b> Outbound REST, Scripted REST API, AWS Bedrock, Claude, ITSM extension</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Resume ATS Analyzer with Now Assist</h3>
+        <p class="when">November to December 2025</p>
+        <p class="result">About 40% less manual screening time</p>
+      </div>
+      <div>
+        <ul class="points">
+          <li>Designed a screening workflow that parses uploaded resumes, scores candidates against the job requirements and gives hiring managers a ranked shortlist.</li>
+          <li>Management adopted it to schedule real interviews for senior ServiceNow developer positions.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works">
+          <li><b>Resume</b><small>Uploaded file</small></li>
+          <li><b>Document Intelligence</b><small>Extracts the details</small></li>
+          <li><b>Now Assist</b><small>Scores against the job</small></li>
+          <li><b>Ranked shortlist</b><small>For hiring managers</small></li>
+        </ol>
+        <p class="built"><b>Built with</b> Now Assist Skill Kit, Document Intelligence, GenAI</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Azure and ServiceNow integration</h3>
+        <p class="when">October to November 2025</p>
+        <p class="result">About 8 hours of manual data entry saved each week</p>
+      </div>
+      <div>
+        <ul class="points">
+          <li>Built a secure REST integration between ServiceNow and Microsoft Azure that synchronises data automatically when events occur.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works">
+          <li><b>Event</b><small>Triggers the sync</small></li>
+          <li><b>REST API</b><small>Secured with OAuth 2.0</small></li>
+          <li><b>Data in sync</b><small>ServiceNow and Azure</small></li>
+        </ol>
+        <p class="built"><b>Built with</b> REST API, OAuth 2.0, Microsoft Azure</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Credit Limit Management dashboard</h3>
+        <p class="when">January 2026 to present</p>
+        <p class="result">About 30% better review efficiency</p>
+      </div>
+      <div>
+        <ul class="points">
+          <li>Built a role-scoped dashboard that gives regional, zonal and national users one view of credit exposure, utilisation, risk and review status.</li>
+          <li>Added district, depot, segment and period filters that drive live KPIs, plus Customer 360 and approval request widgets.</li>
+        </ul>
+        <p class="built" style="margin-top:20px"><b>Built with</b> Performance Analytics, GlideRecord, GlideAggregate</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <table>
+      <thead><tr><th scope="col">Area</th><th scope="col">What I use</th><th scope="col">Used in</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">AI and GenAI</th><td>Now Assist, Now Assist Skill Kit, Document Intelligence, AI Agents, agentic workflows, A2A and MCP connections, ServiceNow Build Agent, prompt engineering</td><td>ATS Analyzer, enterprise automation use cases</td></tr>
+        <tr><th scope="row">ServiceNow development</th><td>Business Rules, Script Includes, Client Scripts, UI Policies, Flow Designer, Workflow Editor, Scheduled Jobs, ACLs, Update Sets, Glide API</td><td>Custom application development at Mindsprint</td></tr>
+        <tr><th scope="row">Service Portal</th><td>Widget development, portal UI design, Service Catalog, AngularJS</td><td>URMS</td></tr>
+        <tr><th scope="row">Integrations</th><td>Inbound and outbound REST, Scripted REST APIs, OAuth 2.0, AWS Bedrock (Claude), Microsoft Azure, ITSM extensions</td><td>Sentiment analysis, Azure integration</td></tr>
+        <tr><th scope="row">Platform</th><td>ServiceNow (Zurich), App Engine Studio</td><td>Prototypes and low-code automation</td></tr>
+        <tr><th scope="row">Web and tools</th><td>JavaScript, HTML5, CSS3, REST, JSON, MySQL, Git and GitHub, SN Utils, VS Code, Figma, Canva</td><td>Day-to-day development</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience and credentials</h2>
+
+    <div class="job">
+      <div><h3>ServiceNow Developer</h3><p class="when">Mindsprint Digital India Pvt Ltd<br>September 2025 to present</p></div>
+      <ul class="points">
+        <li>Work in the Centre of Excellence on AI use cases and custom application development.</li>
+        <li>Implemented agentic workflows, AI Agents, and A2A (Agent-to-Agent) and MCP (Model Context Protocol) connections across multiple enterprise automation use cases.</li>
+        <li>Prototype and ship low-code and no-code automation for internal teams and clients with App Engine Studio, ServiceNow Build Agent and Flow Designer.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Certifications</h3>
+      <ul class="certs">
+        <li><b>Certified ServiceNow Administrator (CSA)</b><span>ServiceNow</span></li>
+        <li><b>Certified Application Developer (CAD)</b><span>ServiceNow</span></li>
+        <li><b>Certified Implementation Specialist, IT Service Management (CIS-ITSM)</b><span>ServiceNow</span></li>
+        <li><b>Certified Implementation Specialist, Data Foundation (CIS-DF)</b><span>ServiceNow</span></li>
+        <li><b>Crash Course in Artificial Intelligence</b><span>Great Learning</span></li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Education</h3>
+      <ul class="certs"><li><b>B.E. in Computer Science and Engineering, CGPA 8.8 out of 10</b><span>Dr. D.Y. Patil Institute of Technology, Pimpri, Pune. Graduated June 2025.</span></li></ul>
+    </div>
+
+    <div class="job">
+      <h3>How I work</h3>
+      <div class="about">
+        <p>I like knowing what a workflow is trying to achieve before I start changing the code. The backend can be complicated, but the interface shouldn't make the user pay for that.</p>
+        <p>I use AI where it improves an actual task. It becomes far more useful once it's wired into a structured workflow than as a standalone feature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Hiring for a ServiceNow role, or want to talk through one of these projects? Email is the best way to reach me.</p>
+    <dl class="reach">
+      <div><dt>Email</dt><dd><a href="mailto:purohtisharma0987@gmail.com">purohtisharma0987@gmail.com</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+918825023613">+91 88250 23613</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jatinsharma6969" target="_blank" rel="noopener">in/jatinsharma6969</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/JV-2701" target="_blank" rel="noopener">JV-2701</a></dd></div>
+    </dl>
+    <a class="btn btn-main" href="Jatin_Sharma_Resume.pdf" target="_blank" rel="noopener">Open my resume (PDF)</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Jatin Sharma, Pune, India</div></footer>
+</body>
+</html>
